@@ -1,1 +1,1 @@
-Welcome to the plugin.video.netflix wiki!
+* [Installation](https://github.com/asciidisco/plugin.video.netflix/wiki/Installation)
