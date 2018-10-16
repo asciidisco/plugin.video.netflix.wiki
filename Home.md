@@ -1,1 +1,1 @@
-* [Installation](https://github.com/asciidisco/plugin.video.netflix/wiki/Installation)
+TBA.
